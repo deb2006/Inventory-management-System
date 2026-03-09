@@ -1,0 +1,63 @@
+{
+  "products": [
+    {
+      "id": "ca11",
+      "name": "PCB",
+      "category": "Electronics",
+      "price": 500,
+      "quantity": 1000,
+      "reorderLevel": 10,
+      "description": "Printed Circuit Board for general purpose applications "
+    },
+    {
+      "id": "752f",
+      "name": "Steel Pipes",
+      "category": "Construction",
+      "price": 800,
+      "quantity": 300,
+      "reorderLevel": 10,
+      "description": "pipes made of steel"
+    },
+    {
+      "id": "0211",
+      "name": "3D Printer",
+      "category": "Manufacturing",
+      "price": 6000,
+      "quantity": 10,
+      "reorderLevel": 1,
+      "description": "General purpose 3-d printer"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "1",
+      "name": "Global Steels Ltd",
+      "contactPerson": "John Doe",
+      "email": "contact@globalsteels.com",
+      "phone": "+1234567890",
+      "address": "123 Industrial Way, New York, NY",
+      "category": "Raw Materials"
+    },
+    {
+      "id": "2",
+      "name": "Machinery Hub",
+      "contactPerson": "Jane Smith",
+      "email": "sales@machineryhub.com",
+      "phone": "+0987654321",
+      "address": "456 Tech Park, San Francisco, CA",
+      "category": "Equipment"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "productId": "ca11",
+      "supplierId": "1",
+      "quantity": 50,
+      "orderDate": "2024-03-01T09:00:00Z",
+      "status": "Delivered",
+      "totalCost": 22500
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
